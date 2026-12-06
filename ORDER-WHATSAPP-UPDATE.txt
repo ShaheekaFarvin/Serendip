@@ -1,0 +1,8 @@
+SERANDIP ORDER CONFIRMATION UPDATE
+
+The checkout button now reads: "Confirm order & send to WhatsApp".
+When the customer completes the required name, contact number and delivery address fields and clicks it, the app opens WhatsApp to the configured store number with a pre-filled NEW ORDER REQUEST containing the order reference, products, quantities, prices, product image URLs, estimated total, customer contact, delivery address and notes.
+
+The customer must press Send in WhatsApp. WhatsApp click-to-chat does not send messages automatically, and it cannot attach product image files automatically; image URLs are included in the message so the store can identify the products. The store must reply to confirm stock and delivery before treating the order as accepted.
+
+Configured WhatsApp number: 94766108262 (VITE_WHATSAPP_NUMBER can override it).
